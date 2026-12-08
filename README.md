@@ -51,6 +51,17 @@
 | [**bitvault-node**](https://github.com/bitvault-developers/bitvault-node) | Node software for the BitVault Proof-of-Work Layer 1. |
 | [**bvtwallet-releases**](https://github.com/bitvault-developers/bvtwallet-releases) | Official BVTWallet Android releases. Always check the SHA-256 and the signing certificate before you install. |
 
+**Official downloads.** These repositories hold release files only. Check the SHA-256 before you install.
+
+| App | Downloads | Website |
+|---|---|---|
+| BVTWallet | [bvtwallet-releases](https://github.com/bitvault-developers/bvtwallet-releases) | [bitvault.club](https://bitvault.club) |
+| BVT ARBITRAGE | [bvt-arbitrage-releases](https://github.com/bitvault-developers/bvt-arbitrage-releases) | [arbitrage.bitvaultapp.club](https://arbitrage.bitvaultapp.club) |
+| BVT BOT | [bvt-bot](https://github.com/bitvault-developers/bvt-bot) | [bot.bitvaultapp.club](https://bot.bitvaultapp.club) |
+| BVT VAULT | [bvt-bank](https://github.com/bitvault-developers/bvt-bank) | [bank.bitvaultapp.club](https://bank.bitvaultapp.club) |
+| BVT EMULATOR | [bvt-emulator](https://github.com/bitvault-developers/bvt-emulator) | [emulator.bitvaultapp.club](https://emulator.bitvaultapp.club) |
+| BVT SAFE TASK | [bvt-safe-task-download](https://github.com/bitvault-developers/bvt-safe-task-download) | [safe-task.bitvaultapp.club](https://safe-task.bitvaultapp.club) |
+
 ```bash
 # Claude Code
 /plugin marketplace add bitvault-developers/bvt-skills
