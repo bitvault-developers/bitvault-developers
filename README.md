@@ -26,14 +26,16 @@
 
 <table>
 <tr>
-<td width="33%"><a href="https://github.com/bitvault-developers/bitvault-node"><img src="assets/card-l1.svg" width="100%" alt="BitVault L1: Proof-of-Work, 11 mining algorithms. Node software."></a></td>
-<td width="33%"><a href="https://explorer.bitvault.club"><img src="assets/card-bvm20.svg" width="100%" alt="BVM20: EVM Layer 2, chainId 31338. Explorer."></a></td>
-<td width="33%"><a href="https://github.com/bitvault-developers/bvt-skills"><img src="assets/card-skills.svg" width="100%" alt="BVT Skills: 157 free skills in 15 plugins."></a></td>
+<td width="50%"><a href="https://github.com/bitvault-developers/bitvault-node"><img src="assets/card-l1.svg" width="100%" alt="BitVault L1: Proof-of-Work, 11 mining algorithms. Node software."></a></td>
+<td width="50%"><a href="https://explorer.bitvault.club"><img src="assets/card-bvm20.svg" width="100%" alt="BVM20: EVM Layer 2, chainId 31338. Explorer."></a></td>
 </tr>
 <tr>
-<td width="33%"><a href="https://github.com/bitvault-developers/bvtwallet-releases"><img src="assets/card-wallet.svg" width="100%" alt="BVTWallet: official Android releases."></a></td>
-<td width="33%"><a href="https://bitvaultpool.com"><img src="assets/card-pool.svg" width="100%" alt="BVT Pool: mine BVT and partner coins."></a></td>
-<td width="33%"><a href="https://bitvaultapp.club"><img src="assets/card-apps.svg" width="100%" alt="BitVault Apps: 25 apps, one wallet and identity."></a></td>
+<td width="50%"><a href="https://github.com/bitvault-developers/bvt-skills"><img src="assets/card-skills.svg" width="100%" alt="BVT Skills: 157 free skills in 15 plugins."></a></td>
+<td width="50%"><a href="https://github.com/bitvault-developers/bvtwallet-releases"><img src="assets/card-wallet.svg" width="100%" alt="BVTWallet: official Android releases."></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://bitvaultpool.com"><img src="assets/card-pool.svg" width="100%" alt="BVT Pool: mine BVT and partner coins."></a></td>
+<td width="50%"><a href="https://bitvaultapp.club"><img src="assets/card-apps.svg" width="100%" alt="BitVault Apps: 25 apps, one wallet and identity."></a></td>
 </tr>
 </table>
 
