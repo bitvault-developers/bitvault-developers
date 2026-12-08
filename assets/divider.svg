@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label=""><title></title><style>.run{animation:run 5s linear infinite}@keyframes run{from{transform:translateX(-300px)}to{transform:translateX(1200px)}}</style><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#F5C15C" stop-opacity="0"/>
+<stop offset=".5" stop-color="#F5C15C"/><stop offset="1" stop-color="#F5C15C" stop-opacity="0"/></linearGradient></defs>
+<line x1="0" y1="14" x2="1200" y2="14" stroke="#2A2A2F" stroke-width="2"/>
+<rect class="run" x="0" y="13" width="300" height="2" fill="url(#g)"/>
+<rect x="594.0" y="8" width="12" height="12" fill="#0F0F12" transform="rotate(45 600.0 14)" stroke="#F5C15C" stroke-width="2"/><rect x="597.5" y="11.5" width="5.0" height="5.0" fill="#F5C15C" transform="rotate(45 600.0 14)" /></svg>

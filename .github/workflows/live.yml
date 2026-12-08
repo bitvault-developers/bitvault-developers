@@ -1,0 +1,33 @@
+name: live-blockchain
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/live.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: output-branch
+  cancel-in-progress: false
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Last good values
+        run: |
+          git fetch -q --depth 1 origin output && git show origin/output:live.json > /tmp/last.json || echo "{}" > /tmp/last.json
+      - name: Make the card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/live.py --last /tmp/last.json --out /tmp/out
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: tools/publish-output.sh /tmp/out "live blockchain card"
