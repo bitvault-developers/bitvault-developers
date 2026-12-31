@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-30 23:39 UTC",
-  "height": 86177,
-  "hashrate": 227876.2320627803,
-  "difficulty": 0.006647004745150988,
+  "checked": "2026-12-31 06:25 UTC",
+  "height": 86412,
+  "hashrate": 184989.7097946067,
+  "difficulty": 0.003197353322300631,
   "peers": 8,
   "node": "BitVault:8.27.0",
   "target": 60,
   "median": 56,
-  "chain_ok": "2026-12-30 23:39 UTC",
+  "chain_ok": "2026-12-31 06:25 UTC",
   "fresh": true,
   "stars": 1,
   "forks": 0
